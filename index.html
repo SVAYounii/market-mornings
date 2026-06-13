@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Market Mornings Clipper</title>
+<style>
+  :root { --navy:#0b1733; --navy2:#13224a; --gold:#f4b740; --ink:#e8edf7; --muted:#9fb0d0; }
+  * { box-sizing: border-box; }
+  body {
+    margin:0; font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink); background: linear-gradient(160deg,#091126 0%, #13224a 60%, #1c2c5a 100%);
+    line-height:1.6;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 64px 24px 80px; }
+  header { display:flex; align-items:center; gap:14px; margin-bottom: 8px; }
+  .logo { width:42px; height:42px; border-radius:10px;
+    background: radial-gradient(circle at 50% 120%, var(--gold), #ff8a3d 40%, #13224a 70%);
+    box-shadow: 0 4px 18px rgba(244,183,64,.25); }
+  h1 { font-size: 1.9rem; margin: 0; letter-spacing:-.02em; }
+  h2 { margin-top: 2.4rem; font-size: 1.15rem; color: var(--gold); }
+  p, li { color: var(--ink); }
+  .muted { color: var(--muted); }
+  a { color: var(--gold); }
+  .card { background: rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08);
+    border-radius:14px; padding: 20px 22px; margin-top: 18px; }
+  footer { margin-top: 56px; padding-top: 20px; border-top:1px solid rgba(255,255,255,.08);
+    color: var(--muted); font-size:.9rem; }
+  code { background: rgba(255,255,255,.08); padding:2px 6px; border-radius:6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo"></div>
+    <h1>Market Mornings Clipper</h1>
+  </header>
+  <p class="muted">A personal automation tool for a single YouTube channel.</p>
+
+  <div class="card">
+    <p><strong>Market Mornings Clipper</strong> is a personal, single-user tool that the
+    operator runs for their own YouTube channel, <em>Market Mornings</em>. It is not a
+    commercial product, has no external users, and does not charge anyone.</p>
+  </div>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Downloads a source video that the operator has the rights to use.</li>
+    <li>Uses automated analysis to select short highlight segments.</li>
+    <li>Adds captions and formats each segment as a vertical Short.</li>
+    <li>Uploads the resulting Shorts to the operator's own YouTube channel
+        via the YouTube Data API v3, spread across the day.</li>
+  </ul>
+
+  <h2>Who uses it</h2>
+  <p>Only the operator. There is no sign-up, no end-users, and no third-party data.
+  Authorization is granted once by the operator via Google OAuth and used solely to
+  upload videos to their own channel.</p>
+
+  <h2>API usage</h2>
+  <p>This application uses YouTube API Services. Use of the tool is subject to the
+  <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the
+  <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The tool
+  requests only the <code>youtube.upload</code> scope (uploading videos), nothing else.</p>
+
+  <h2>Contact</h2>
+  <p>Younes Aroiych — <a href="mailto:younes048@gmail.com">younes048@gmail.com</a></p>
+
+  <footer>
+    <a href="./privacy.html">Privacy Policy</a> ·
+    Personal project · © 2026 Younes Aroiych
+  </footer>
+</div>
+</body>
+</html>
